@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-tiruchirappalli-resume-template?ref=github)
 
-![IIM Tiruchirappalli Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595e-bd0b-73cf-8c94-dfb317321391/1796801453183.webp)
+![IIM Tiruchirappalli Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595e-bd0b-73cf-8c94-dfb317321391/1796801453183.webp)
 
 [Download the sample PDF](iim-tiruchirappalli-resume-template.pdf)
 
